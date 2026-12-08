@@ -23,7 +23,7 @@ topics still to be filled in.
 | 1 | [SQL Injection](#sql-injection) | Filled |
 | 2 | [Cross-Site Scripting](#cross-site-scripting) | Filled |
 | 3 | [Cross-Site Request Forgery (CSRF)](#cross-site-request-forgery-csrf) | TODO |
-| 4 | [Clickjacking](#clickjacking) | TODO |
+| 4 | [Clickjacking](#clickjacking) | Filled |
 | 5 | [DOM-Based Vulnerabilities](#dom-based-vulnerabilities) | TODO |
 | 6 | [Cross-Origin Resource Sharing (CORS)](#cross-origin-resource-sharing-cors) | TODO |
 | 7 | [XML External Entity (XXE) Injection](#xml-external-entity-xxe-injection) | TODO |
