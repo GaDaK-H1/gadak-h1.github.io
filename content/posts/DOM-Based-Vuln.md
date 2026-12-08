@@ -1,6 +1,6 @@
 ---
 title: "DOM Based Vulnerabilities"
-date: 2026-12-09
+date: 2026-12-08
 draft: false
 description: "Theory, testing methodology, bypass techniques and PortSwigger DOM Based Vulnerabilities lab write-ups."
 tags:
