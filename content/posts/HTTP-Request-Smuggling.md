@@ -849,7 +849,7 @@ foo=bar
 
 **Analysis :**
 
-The best way to identify is to use the HTTP Request Smuggler extension - this one is CL.TE, so we smuggle a request to gain access to `/admin`.
+The best way to identify is to use the HTTP Request Smuggler extension - this one is TE.CL, so we smuggle a request to gain access to `/admin`.
 
 ![Lab 7 - Smuggle Probe result](/images/HTTP-Req-Smuggling/Lab7Smuggle1.png)
 
