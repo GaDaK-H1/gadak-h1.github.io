@@ -25,7 +25,10 @@ jobs:
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v2
         with:
-          hugo-version: 'latest'
+          # Pinned to the last version that successfully built this site (run #62).
+          # Hugo 0.173.1 removed .Language.LanguageDirection / .Language.LanguageCode,
+          # which the pinned PaperMod theme (c4ca7ca) still uses, failing the build.
+          hugo-version: '0.172.4'
           extended: true
       - name: Build
         run: hugo --minify
