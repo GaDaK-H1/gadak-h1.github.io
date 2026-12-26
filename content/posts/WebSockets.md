@@ -97,7 +97,7 @@ If the session cookie is set with `SameSite=None; Secure; HttpOnly` and the WebS
 
 ### 4. `htmlEncode()` Bypass
 
-Even when HTML encoding is applied to dangerous characters, mixed-case event handlers and backtick-delimited JavaScript (`alert\`1\``) can slip through because the blocklist does not match the varied casing.
+Even when HTML encoding is applied to dangerous characters, mixed-case event handlers and backtick-delimited JavaScript can slip through because the blocklist does not match the varied casing. For example, `alert\`1\`` uses backticks instead of parentheses.
 
 ## WebSocket Payloads (10+ Sources)
 
@@ -180,7 +180,7 @@ ws.onmessage = function(event) {
 ### WebSocket URL Fuzzer String
 
 ```
-wss://TARGET/chat?test=<>\'\"<script>{{7*7}}$(alert(1)}"-prompt(69)-"fuzzer
+wss://TARGET/chat?test=<>\'\"<script>FUZZER}$(alert(1)}"-prompt(69)-"fuzzer
 ```
 
 ### WebSocket in DOM XSS Source/Sink List
